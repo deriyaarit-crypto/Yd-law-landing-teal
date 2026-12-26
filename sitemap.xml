@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://derilaw.netlify.app/</loc>
-  </url>
+  <url><loc>https://derilaw.netlify.app/</loc></url>
+  <url><loc>https://derilaw.netlify.app/firearms-licensing/</loc></url>
+  <url><loc>https://derilaw.netlify.app/police-misconduct/</loc></url>
+  <url><loc>https://derilaw.netlify.app/neighbor-disputes/</loc></url>
+  <url><loc>https://derilaw.netlify.app/harassment-order/</loc></url>
+  <url><loc>https://derilaw.netlify.app/protection-order/</loc></url>
+  <url><loc>https://derilaw.netlify.app/appeal-closed-case/</loc></url>
+  <url><loc>https://derilaw.netlify.app/change-closure-ground/</loc></url>
+  <url><loc>https://derilaw.netlify.app/criminal-defense/</loc></url>
+  <url><loc>https://derilaw.netlify.app/arrest/</loc></url>
 </urlset>

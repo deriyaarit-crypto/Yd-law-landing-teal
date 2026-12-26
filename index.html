@@ -6,6 +6,16 @@
 <title>עורכת דין יערית דרעי | פלילי ונפגעי עבירה</title>
 <meta name="description" content="עורכת דין יערית דרעי - ייצוג משפטי בתחומי הפלילי, נפגעי עבירה, רישוי נשק, חנינות וועדות שחרורים. עבר כקצינה וכתובעת במשטרת ישראל.">
 
+<link rel="canonical" href="https://derilaw.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="עורכת דין יערית דרעי">
+<meta property="og:title" content="עורכת דין יערית דרעי | פלילי ונפגעי עבירה">
+<meta property="og:description" content="עורכת דין יערית דרעי - ייצוג משפטי בתחומי הפלילי, נפגעי עבירה, רישוי נשק, חנינות וועדות שחרורים. עבר כקצינה וכתובעת במשטרת ישראל.">
+<meta property="og:url" content="https://derilaw.netlify.app/">
+<meta property="og:image" content="https://derilaw.netlify.app/images/yaarit-deri.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "עורכת דין יערית דרעי", "url": "https://derilaw.netlify.app/", "telephone": "+972-54-201-5544", "email": "yd@deri-law.com", "image": "https://derilaw.netlify.app/images/yaarit-deri.jpg"}</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -269,6 +279,17 @@
     direction:rtl;
   }
   #email-toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+
+  /* TOPICS */
+  .topics{ margin-top:44px; }
+  .topics h3{ font-size:20px; font-weight:800; margin-bottom:16px; }
+  .topic-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .topic-grid a{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:16px 18px; transition:border-color 200ms var(--ease-out); }
+  .topic-grid a:hover{ border-color:var(--teal); }
+  .topic-grid b{ display:block; font-size:16px; font-weight:800; }
+  .topic-grid span{ display:block; margin-top:3px; font-size:14px; color:var(--ink-soft); }
+  @media (max-width:860px){ .topic-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:480px){ .topic-grid{ grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -413,7 +434,7 @@
       <h2 class="section-title" style="margin-top:16px;">ליווי משפטי בשישה תחומים מרכזיים</h2>
     </div>
     <div class="practice-list" data-reveal>
-      <a class="practice-row" href="#contact">
+      <a class="practice-row" href="/criminal-defense/">
         <span class="icon-wrap"><svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7h12M6.4 7 3 14.5a3.4 3.4 0 0 0 6.8 0L6.4 7Zm11.2 0L14.2 14.5a3.4 3.4 0 0 0 6.8 0L17.6 7Z"/></svg></span>
         <div><h3>משפט פלילי</h3><p>ייצוג והגנה בכל שלבי ההליך הפלילי - מחקירה ועד למשפט.</p></div>
         <svg class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
@@ -423,7 +444,7 @@
         <div><h3>נפגעי עבירה</h3><p>ליווי משפטי רגיש לנפגעי עבירה והגשת תביעות פיצויים.</p></div>
         <svg class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
       </a>
-      <a class="practice-row" href="#contact">
+      <a class="practice-row" href="/firearms-licensing/">
         <span class="icon-wrap"><svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.2"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg></span>
         <div><h3>רישוי נשק</h3><p>ליווי מלא בהליכי רישוי, כולל ערעורים מול הרשויות.</p></div>
         <svg class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
@@ -438,11 +459,25 @@
         <div><h3>ייצוג בפני ועדות</h3><p>ועדות שחרורים וועדות פסיכיאטריות, עם הכנה יסודית.</p></div>
         <svg class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
       </a>
-      <a class="practice-row" href="#contact">
+      <a class="practice-row" href="/police-misconduct/">
         <span class="icon-wrap"><svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5.2 3.4 9 8 10 4.6-1 8-4.8 8-10V5l-8-3Z"/><path d="M9.5 12.5 11 14l3.5-3.5"/></svg></span>
         <div><h3>ייצוג שוטרים</h3><p>הליכי משמעת ומח"ש, עם הבנה של הדין המשמעתי.</p></div>
         <svg class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
       </a>
+    </div>
+    <div class="topics" data-reveal>
+      <h3>מידע לפי נושא</h3>
+      <div class="topic-grid">
+        <a href="/firearms-licensing/"><b>רישוי נשק</b><span>ערר על סירוב או ביטול</span></a>
+        <a href="/police-misconduct/"><b>מח״ש</b><span>תלונה, ערר וייצוג שוטרים</span></a>
+        <a href="/neighbor-disputes/"><b>סכסוכי שכנים</b><span>איומים, רעש ותלונות הדדיות</span></a>
+        <a href="/harassment-order/"><b>הטרדה מאיימת</b><span>בקשה לצו והתנגדות</span></a>
+        <a href="/protection-order/"><b>צו הגנה</b><span>צו נגד בן משפחה</span></a>
+        <a href="/appeal-closed-case/"><b>ערר על סגירת תיק</b><span>60 ימים להגיש</span></a>
+        <a href="/change-closure-ground/"><b>שינוי עילת סגירה</b><span>מחוסר ראיות לחוסר אשמה</span></a>
+        <a href="/criminal-defense/"><b>ייצוג פלילי</b><span>חקירה, שימוע ומשפט</span></a>
+        <a href="/arrest/"><b>מעצר</b><span>השעות הראשונות</span></a>
+      </div>
     </div>
   </div>
 </section>
